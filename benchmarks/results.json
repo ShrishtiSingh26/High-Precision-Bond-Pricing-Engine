@@ -1,0 +1,25 @@
+{
+  "cpus": 1,
+  "deterministic_repeat": true,
+  "e2e_batch_incl_curve_and_zspread_per_sec": 164.50182849827831,
+  "e2e_batch_second_run_per_sec": 171.1981081940686,
+  "errors": 0,
+  "n_bonds": 2000,
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "price_from_yield_us": {
+    "max": 2780.422,
+    "p50": 104.815,
+    "p99": 441.508
+  },
+  "price_per_sec_single_core": 8004.659608413973,
+  "python": "3.12.3",
+  "seed": 1,
+  "settlement": "2026-12-07",
+  "version": "1.0.0",
+  "yield_from_price_us": {
+    "max": 4591.862,
+    "p50": 639.983,
+    "p99": 2904.479
+  },
+  "yield_solve_per_sec_single_core": 1333.80772872821
+}
