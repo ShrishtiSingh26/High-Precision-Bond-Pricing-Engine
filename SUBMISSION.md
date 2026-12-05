@@ -1,7 +1,11 @@
 # Problem: High-Precision Bond Pricing Engine
 Candidate Name: Shrishti Singh
+
 Institution & Roll Identifier: Vellore Institute of Technology | 23BAI10114
+
 GitHub Repository Link: https://github.com/ShrishtiSingh26/High-Precision-Bond-Pricing-Engine
+
+Target Commit Hash: 65b47e4be1988a995bfb1921b0bb886b817b8ae2
 
 ## 1. Problem Definition
 Build a deterministic, high-throughput engine that turns term sheets (coupon, frequency, day count, business-day rules, EOM) plus market data (yield, clean price, zero curve, observed demand) into accrued interest, clean/dirty prices, yields, risk measures and demand-aware quotes, with bit-identical results across runs.
